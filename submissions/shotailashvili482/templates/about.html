@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    About
+{% endblock %}
+
+{% block content %}
+        <h1>About {{ name }}</h1>
+
+    <p>{{ name }} is {{ age }} years old and lives in {{ city }}.</p>
+
+
+    {% if age >= 18 %}
+        <p>I am an adult.</p>
+    {% else %}
+        <p>I am not an adult yet.</p>
+    {% endif %}
+{% endblock %}
+
+
+
+
+</body>
+</html>
